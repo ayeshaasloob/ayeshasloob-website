@@ -7,6 +7,11 @@
 
 # ---------- Preprints and submitted ----------
 - status: preprint
+  authors: ["Takayuki Hibi", "Ayesha Asloob Qureshi"]
+  title: "An Algebra with straightening laws which is an integral domain and which is not Cohen--Macaulay"
+  arxiv: "2611.28761"
+
+- status: preprint
   authors: ["Marie Amalore Nambi", "Francesco Navarra", "Ayesha Asloob Qureshi", "Dharm Veer"]
   title: "Squarefree powers of simplicial forests"
   arxiv: "2611.27531"
