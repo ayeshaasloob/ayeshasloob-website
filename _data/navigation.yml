@@ -2,9 +2,6 @@
 - title: Bio
   url: /
   group: primary
-- title: CV
-  url: /cv/
-  group: primary
 - title: Publications
   url: /publications/
   group: primary
