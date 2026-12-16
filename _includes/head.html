@@ -11,5 +11,5 @@
 {% for st in site.data.styles %}{% if st.name == style or show_switcher %}
 <link rel="stylesheet" href="{{ st.fonts }}">
 {% endif %}{% endfor %}
-<link id="theme-css" rel="stylesheet" href="{{ '/assets/css/' | append: style | append: '.css' | relative_url }}">
+<link id="theme-css" rel="stylesheet" href="{{ '/assets/css/' | append: style | append: '.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script>document.documentElement.classList.add('js');</script>
