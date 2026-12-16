@@ -21,7 +21,7 @@ description: Selected academic highlights and full curriculum vitae of Ayesha As
 
 ## Selected honors and fellowships
 
-- **2026:** TÜBA-GEBİP Outstanding Young Scientist Award in commutative algebra, Turkish Academy of Sciences (TÜBA)
+- **2026:** TÜBA-GEBİP Outstanding Young Scientist Award, Turkish Academy of Sciences (TÜBA)
 - **September 2026:** Research in Pairs Program, Mathematisches Forschungsinstitut Oberwolfach, Germany
 - **2024:** Young Scientist Award (BAGEP), The Science Academy, Türkiye
 - **2019–2024:** Junior Associate Fellowship, ICTP, Trieste, Italy
