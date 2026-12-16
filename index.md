@@ -5,8 +5,6 @@ permalink: /
 description: Ayesha Asloob Qureshi, Faculty Member in the Faculty of Engineering and Natural Sciences at Sabancı Üniversitesi, Istanbul. Research in commutative algebra, combinatorics and algebraic statistics.
 ---
 
-[Curriculum vitae]({{ '/cv/' | relative_url }})
-
 ## Research interests
 
 My research lies at the intersection of Commutative Algebra, Combinatorics and Algebraic Statistics.
@@ -16,3 +14,7 @@ My research lies at the intersection of Commutative Algebra, Combinatorics and A
 - **Gröbner basis theory** and its applications.
 
 Part of my research requires intensive use of computer algebra software and developing packages to facilitate the computations.
+
+## Curriculum vitae
+
+{% include cv-content.md heading_prefix='#' %}
