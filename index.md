@@ -15,6 +15,4 @@ My research lies at the intersection of Commutative Algebra, Combinatorics and A
 
 Part of my research requires intensive use of computer algebra software and developing packages to facilitate the computations.
 
-## Curriculum vitae
-
-{% include cv-content.md heading_prefix='#' %}
+{% include cv-content.md bio=true %}

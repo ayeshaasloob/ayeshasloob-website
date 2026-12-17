@@ -39,8 +39,8 @@ layout: default
     </figure>
 
     <h1 class="home-title">{{ p.name }}</h1>
+    {% if p.official_name %}<p class="muted small">(Official name: {{ p.official_name }})</p>{% endif %}
     <p class="home-lead">{{ p.role }} at <a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>, {{ p.location }}.</p>
-    {% if p.official_name %}<p class="muted small">Official name: {{ p.official_name }}</p>{% endif %}
 
     <div class="prose">
       {{ content }}
